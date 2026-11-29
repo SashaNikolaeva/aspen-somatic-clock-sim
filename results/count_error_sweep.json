@@ -1,0 +1,50 @@
+[
+ {
+  "sd": 0.0,
+  "truth": "division",
+  "power_time": 0.05333333333333334,
+  "power_div": 1.0
+ },
+ {
+  "sd": 0.0,
+  "truth": "time",
+  "power_time": 1.0,
+  "power_div": 0.05333333333333334
+ },
+ {
+  "sd": 0.05,
+  "truth": "division",
+  "power_time": 0.10333333333333333,
+  "power_div": 1.0
+ },
+ {
+  "sd": 0.05,
+  "truth": "time",
+  "power_time": 1.0,
+  "power_div": 0.04666666666666667
+ },
+ {
+  "sd": 0.1,
+  "truth": "division",
+  "power_time": 0.37333333333333335,
+  "power_div": 1.0
+ },
+ {
+  "sd": 0.1,
+  "truth": "time",
+  "power_time": 1.0,
+  "power_div": 0.03666666666666667
+ },
+ {
+  "sd": 0.2,
+  "truth": "division",
+  "power_time": 0.93,
+  "power_div": 0.9833333333333333
+ },
+ {
+  "sd": 0.2,
+  "truth": "time",
+  "power_time": 1.0,
+  "power_div": 0.06666666666666667
+ }
+]
