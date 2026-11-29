@@ -18,10 +18,10 @@ where u_d is the mutation rate per cell made and u_t is the mutation rate per da
 
 | Script | What it does | Figure |
 |---|---|---|
-| `somatic_clock_sim.py` | The original power simulation: Lake Tahoe site, 3 heights x 2 sides per ramet, whole genomes at 80x. How often do I detect a division effect when division, time, or both drive mutation? | Fig. 1a, 1b |
+| `somatic_clock_sim.py` | The original power simulation: Lake Tahoe site, 3 heights x 2 sides per ramet, whole genomes at 80x. How often is a division effect detected when division, time, or both drive mutation? | Fig. 1a, 1b |
 | `robustness_sim.py` | A stress test of the first simulation. It adds the counting error from three radial files to the model, and a separate damage term for the south side. It also asks what happens if the south side grows faster and gets extra damage (UV) that is not measured. | Fig. 1c, 1d |
 | `robustness_curve.py` | The power curve (4 to 32 ramets) with the corrected model under that stress scenario. | Fig. 1c |
-| `mosaic_aneuploidy_sim.py` | How small a share of aneuploid cells I can detect in one 80x cambium sample, using read depth alone (as in Nikolaeva et al.'s redwood work) or read depth plus allele balance at phased heterozygous sites. | Fig. 1e |
+| `mosaic_aneuploidy_sim.py` | How small a share of aneuploid cells can be detected in one 80x cambium sample, using read depth alone (as in Nikolaeva et al.'s redwood work) or read depth plus allele balance at phased heterozygous sites. | Fig. 1e |
 | `make_fig1.py` | Draws Figure 1 of the proposal from the saved results. | Fig. 1 |
 
 All saved outputs are in `results/`: the JSON files, short summaries (`SUMMARY.md`, `ROBUSTNESS.md`, `MOSAIC_SUMMARY.md`), and the figures.
