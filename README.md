@@ -1,7 +1,5 @@
 # Does warming speed up the somatic mutation clock in clonal aspen?
 
-Simulations for Sasha Nikolaeva's Simons Postdoctoral Fellowship in Plant Biology proposal (2027, sponsor Ben Blonder, UC Berkeley).
-
 **Authorship.** The code in this repository was written by Claude (Anthropic's AI assistant), working with Sasha Nikolaeva. Sasha set the scientific question, the field design and the constraints; Claude wrote the simulations, ran them, reviewed them critically and fixed the problems that review found. The purpose is to check whether the sampling design can answer the question before any trees are cut, and to show where it could fail.
 
 ## The question
